@@ -10,7 +10,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/luffykap/mymavenapp11.git'
+                git 'https://github.com/luffykap/mymaven.git'
             }
         }
 
