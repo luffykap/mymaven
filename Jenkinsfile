@@ -8,12 +8,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/luffykap/mymaven.git'
-            }
-        }
-
         stage('Build') {
             steps {
                 sh 'mvn clean compile'
